@@ -9,6 +9,7 @@ An early-stage AI Systems project exploring model fine-tuning requests and their
 - `playground.ipynb` — loads the dataset and displays previews, summary statistics, and column information.
 - `training_experiments.ipynb` — evaluates AI-based workload parameter extraction, compares prompt performance, and includes an interactive GPU recommendation chat.
 - `data/data.xlsx` — sample fine-tuning requests and their structured training parameters. My data is only 60 samples, so I will be storing it in the repository directly.
+- `videos/System Demo.mov` — demonstration video that shows the system's functionality, user interaction, and GPU recommendation process.
 - `requirements.txt` — pip dependencies for the API, scripts, and notebooks.
 
 ## Quick start
